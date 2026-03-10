@@ -1,0 +1,52 @@
+.card{
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  margin-bottom:10px;
+}
+
+.card h3{
+  margin:10px 0 5px 0;
+}
+
+.card p{
+  font-size:14px;
+  color:#555;
+}
+
+.card-buttons{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:10px;
+}
+
+button{
+  padding:8px 12px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  color:white;
+}
+
+button:nth-child(1){
+  background:black;
+}
+button:nth-child(2){
+  background:orange;
+}
+
+.cart-message{
+  margin-top:5px;
+  font-size:14px;
+  color:green;
+  font-weight:bold;
+}
